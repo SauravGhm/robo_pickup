@@ -1,0 +1,13 @@
+numpy
+opencv-python
+pyrealsense2
+xarm-python-sdk
+
+# Vision (YOLO)
+ultralytics
+torch
+
+# RL / Simulation
+stable-baselines3
+gymnasium
+pybullet

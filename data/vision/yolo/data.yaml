@@ -1,0 +1,5 @@
+path: data/vision/yolo
+train: images/train
+val: images/val
+names:
+  0: red_ball

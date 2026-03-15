@@ -1,0 +1,19 @@
+{
+  "device_index": 6,
+  "width": 640,
+  "height": 480,
+  "fps": 30,
+  "saved_at": "2026-01-28 16:30:34",
+  "params": {
+    "H1_min": 0,
+    "H1_max": 10,
+    "H2_min": 170,
+    "H2_max": 180,
+    "S_min": 120,
+    "S_max": 255,
+    "V_min": 70,
+    "V_max": 255,
+    "median_blur": 7,
+    "min_area": 150
+  }
+}
